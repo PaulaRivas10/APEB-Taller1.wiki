@@ -1,12 +1,15 @@
-# DATOS ACADÉMICOS 
+# _**DATOS ACADÉMICOS **_
 
 ### Estudiante: Paula Rivas
 
-### Materia: Fundamentos computacionales
+### Materia: Introducción a la programación
 
-### Desarrollar las habilidades necesarias para gestionar proyectos de programación utilizando Git y GitHub de manera efectiva.
+***
 
-## Instalación de Git Bush en el dispositivo: 
+> ### Desarrollar las habilidades necesarias para gestionar proyectos de programación utilizando Git y GitHub de manera efectiva.
+
+## Instalación de Git Bash en el dispositivo
+ [https://git-scm.com/download/win](h)
 
 ![PAULA EMANEM{}](https://github.com/PaulaRivas10/APEB-Taller1/blob/main/CAP.%20GIT/GIT%201.png?raw=true)
 
@@ -14,30 +17,61 @@
 
 ![2](https://github.com/PaulaRivas10/APEB-Taller1/blob/main/CAP.%20GIT/GIT%202.png)
 
-## Esperamos a que complete la descarga
+## Esperamos a que se complete la descarga
 
 ![3](https://github.com/PaulaRivas10/APEB-Taller1/blob/main/CAP.%20GIT/GIT%203.png)
 
-## Hacemos click en finish 
+***
 
-![4](https://github.com/PaulaRivas10/APEB-Taller1/blob/main/CAP.%20GIT/GIT%204.png)
 
 ## Una vez instalado configuramos es Git con nuestro nombre y correo 
 
 ![f](https://github.com/PaulaRivas10/APEB-Taller1/blob/main/CAP.%20GIT/GIT%208.png)
 
-## Ponemos cd para poder ubicarlo 
+## Ponemos "cd" para poder ubicarlo 
 
 ![s](https://github.com/PaulaRivas10/APEB-Taller1/blob/main/CAP.%20GIT/GIT%209.png)
 
-Abrimos el NetBeans y ubicamos en que carpeta guardar el proyecto 1
+## Creamos un proyecto con el IDE de programación Netbeans
+
+> **Lo nombramos como Proyecto 01**
 
 ![d](https://github.com/PaulaRivas10/APEB-Taller1/blob/main/CAP.%20GIT/GIT%2010.png)
 
-## Creamos el PROYECTO 1 
+## Agregamos el siguiente texto, para que se presente dicha información al ejecutar el programa:
 
 ![f](https://github.com/PaulaRivas10/APEB-Taller1/blob/main/CAP.%20GIT/GIT%2011.png)
 
-## En Git Bash colocamos los comandos para poder ejecutar el proyecto y subirlo a github
+## En Git Bash colocamos los comandos para poder ejecutar el proyecto y subirlo a GitHub
 
 ![Z](https://github.com/PaulaRivas10/APEB-Taller1/blob/main/CAP.%20GIT/GIT%2014%20.png)
+
+## Repetimos el mismo proceso para modificar el proyecto
+
+![m](https://github.com/PaulaRivas10/APEB-Taller1/blob/main/CAP.%20GIT/GIT%2012%20P2.png)
+
+![j](https://github.com/PaulaRivas10/APEB-Taller1/blob/main/CAP.%20GIT/GIT%2016%20MODIFIQUE%20EL%20PROYECTO%201.png)
+
+* ### Ejecutamos los comandos
+
+![k](https://github.com/PaulaRivas10/APEB-Taller1/blob/main/CAP.%20GIT/GIT%2019.png)
+
+***
+
+
+## Creamos nuevamente un proyecto con el IDE de programación NetBeans
+
+> **Lo llamamos Proyecto 2**
+
+![l](https://github.com/PaulaRivas10/APEB-Taller1/blob/main/CAP.%20GIT/GIT%2013%20P2.png)
+
+* ### Ejecutamos los comandos 
+
+![w](https://github.com/PaulaRivas10/APEB-Taller1/blob/main/CAP.%20GIT/GIT%2018.png)
+
+***
+
+## Verificamos que el repositorio en nuestra cuenta de github esté actualizado.
+
+![w](https://github.com/PaulaRivas10/APEB-Taller1/blob/main/CAP.%20GIT/GIT%2020.png)
+
