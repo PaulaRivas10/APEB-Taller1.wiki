@@ -34,9 +34,10 @@ Abrimos el NetBeans y ubicamos en que carpeta guardar el proyecto 1
 
 ![d](https://github.com/PaulaRivas10/APEB-Taller1/blob/main/CAP.%20GIT/GIT%2010.png)
 
-Creamos el PROYECTO 1 
+## Creamos el PROYECTO 1 
 
 ![f](https://github.com/PaulaRivas10/APEB-Taller1/blob/main/CAP.%20GIT/GIT%2011.png)
 
-En Git Bash colocamos los comandos para poder ejecutar el proyecto y subirlo a github
+## En Git Bash colocamos los comandos para poder ejecutar el proyecto y subirlo a github
+
 ![Z](https://github.com/PaulaRivas10/APEB-Taller1/blob/main/CAP.%20GIT/GIT%2014%20.png)
